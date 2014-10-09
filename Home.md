@@ -5,15 +5,15 @@ Welcome to the SwiftSteeringBehavior wiki!
 
 ### Draft:
 
-Title: How to use Swfit and SpriteKit to programming AI-Steering Behaviors!
+Title: How to use Swfit and SpriteKit for programming AI-Steering Behaviors!
 
-Step1: How to use  Swift to programming an Vector2D class;(include new APIs on SpriteKit’s Vector2D)
+Step1: How to use  Swift for programming a Vector2D class;(including new APIs on SpriteKit’s Vector2D)
 
-Step2:How to use Vector2D and SpriteKit to programming AI-Steering Behaviors-Arrive; (include Xcode6 Scene Editor, Playgrounds)
+Step2:How to use Vector2D and SpriteKit for programming AI-Steering Behaviors-Arrive; (including Xcode6 Scene Editor, Playgrounds)
 
-Step3:How to use Vector2D and SpriteKit to programming more AI-Steering Behaviors(Flee,Avoid,Wand…);(include Xcode6 Scene Editor, Playgrounds)
+Step3:How to use Vector2D and SpriteKit for programming more AI-Steering Behaviors(Flee,Avoid,Wand…);(including Xcode6 Scene Editor, Playgrounds)
 
-During those section we can learned:How to create games in Swift using the new in Xcode6 Scene Editor, Playgrounds, and new APIs.
+During those sections we can learn: How to create games in Swift using the new Xcode6 Scene Editor, Playgrounds, and new APIs.
 
 ### Code Reference:
 
