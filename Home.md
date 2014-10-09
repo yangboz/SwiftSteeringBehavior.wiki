@@ -24,3 +24,7 @@ https://github.com/yangboz/as3SteeringBehavior
 ### Concept Reference:
 
 http://blog.lookbackon.com/?page_id=316
+
+### Other Reference:
+
+http://www.ymc.ch/en/playing-with-ios-8-sprite-kit-and-sklightnode
