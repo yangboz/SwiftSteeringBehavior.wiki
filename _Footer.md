@@ -1,0 +1,1 @@
+Keywords: animation techniques, virtual/interactive environments, games, simulation, behavioral animation, autonomous agent, situated, embodied, reactive, vehicle, steering, path planning, path following, pursuit, evasion, obstacle avoidance, collision avoidance, flocking, group behavior, navigation, artificial life, improvisation.
