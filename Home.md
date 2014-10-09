@@ -28,3 +28,5 @@ http://blog.lookbackon.com/?page_id=316
 ### Other Reference:
 
 http://www.ymc.ch/en/playing-with-ios-8-sprite-kit-and-sklightnode
+
+http://www.imore.com/ios-8-scenekit-explained
