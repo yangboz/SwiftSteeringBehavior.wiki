@@ -2,6 +2,13 @@ Welcome to the SwiftSteeringBehavior wiki!
 
 ## Description:
 
+This workshop helps both beginner and professional to sharpen their programming skills through a step-by-step approach.
+
+The following type of (AI) essays are analyzed and practiced:Steering Behaviors,Arrive,Flee,Avoid,etc.
+
+The following type of (iOS8,Swift) essays are analyzed and practiced:SpriteKit,,etc.
+
+Reader learn to develop the writing process from brainstorming to outlining, to drafting and revising. They learn how to cite sources correctly in different types of coding(Swift/Obj-C), reading an array of theory that teach the AI-SteeringBehaviors concept and practices with code Swift on iOS8. After tutorials provides an exam, so readers know exactly how their coding result will be evaluated. This tutorials meets both beginner and professional and is based on the A+ tutorial reference.
 
 ### Draft:
 
@@ -30,3 +37,7 @@ http://blog.lookbackon.com/?page_id=316
 http://www.ymc.ch/en/playing-with-ios-8-sprite-kit-and-sklightnode
 
 http://www.imore.com/ios-8-scenekit-explained
+
+### A+ Tutorial:
+
+http://crafterminds.com/2012/04/write-an-a-plus-tutorial/
