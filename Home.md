@@ -22,6 +22,10 @@ Step3:How to use Vector2D and SpriteKit for programming more AI-Steering Behavio
 
 During those sections we can learn: How to create games in Swift using the new Xcode6 Scene Editor, Playgrounds, and new APIs.
 
+### Workshop:
+
+
+
 ### Code Reference:
 
 https://github.com/yangboz/ObjCSteeringBehavior
@@ -41,3 +45,7 @@ http://www.imore.com/ios-8-scenekit-explained
 ### A+ Tutorial:
 
 http://crafterminds.com/2012/04/write-an-a-plus-tutorial/
+
+### AI Steering Behaviors:
+
+http://gamedevelopment.tutsplus.com/series/understanding-steering-behaviors--gamedev-12732
