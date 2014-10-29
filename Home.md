@@ -24,7 +24,17 @@ During those sections we can learn: How to create games in Swift using the new X
 
 ### Workshop:
 
+#####1. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 1- Hello Swift
 
+#####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
+
+#####3. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 3- Vector2D SpriteKit
+
+#####4. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 4- SpriteKit AI
+
+#####5. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 5- AI Steering Behaviors
+
+#####6. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 6- Steering Behaviors SpriteKit
 
 ### Code Reference:
 
