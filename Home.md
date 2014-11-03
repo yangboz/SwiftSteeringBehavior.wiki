@@ -24,7 +24,7 @@ During those sections we can learn: How to create games in Swift using the new X
 
 ### Workshop:
 
-#####1. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 1- Hello Swift
+####1. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 1- Hello Swift
 
 In this tutorial, we begin our study of iOS8 Swift programming with a general overview of Apple's new language. We go on to define the iOS8 applications that a programming language named Swift can expect to encounter every programming-day,the XCode-6 parts that you actually touch.
 
@@ -34,7 +34,7 @@ After this lesson, you will be able to: Describe the three stages of computing.
 
 Estimated lesson time: 3 hours
 
-####### What-if
+###### What-if
 
 ######## iOS8,Swift,Sprite Kit
 
@@ -55,15 +55,15 @@ Estimated lesson time: 3 hours
 ###### Task
 
 
-#####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
+####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
 
-#####3. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 3- Vector2D SpriteKit
+####3. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 3- Vector2D SpriteKit
 
-#####4. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 4- SpriteKit AI
+####4. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 4- SpriteKit AI
 
-#####5. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 5- AI Steering Behaviors
+####5. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 5- AI Steering Behaviors
 
-#####6. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 6- Steering Behaviors SpriteKit
+####6. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 6- Steering Behaviors SpriteKit
 
 ### Code Reference:
 
