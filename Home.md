@@ -32,9 +32,11 @@ In this lesson, we discuss the stages of Swift programming  and how it relate to
 
 After this lesson, you will be able to: Describe the three stages of computing.
 
-Estimated lesson time: 15 minutes
+Estimated lesson time: 3 hours
 
-####### iOS8,Swift,Sprite Kit
+####### What-if
+
+######## iOS8,Swift,Sprite Kit
 
 **What is iOS8?** iOS 8 is the biggest release for developers since the introduction of the App Store. We’ve given them new tools to extend the reach of their apps and opened up new opportunities for them to take advantage of iCloud, Touch ID, and more. Which means you’re seeing exciting new apps with capabilities that were never possible before.
 
@@ -42,11 +44,16 @@ Estimated lesson time: 15 minutes
 
 **What is Sprite Kit?** Sprite Kit provides a graphics rendering and animation infrastructure that you can use to animate arbitrary textured images, or sprites. Sprite Kit uses a traditional rendering loop where the contents of each frame are processed before the frame is rendered. Your game determines the contents of the scene and how those contents change in each frame. Sprite Kit does the work to render frames of animation efficiently using the graphics hardware. Sprite Kit is optimized so that the positions of sprites can be changed arbitrarily in each frame of animation.
 
-####### AI,Steering Behaviors
+######## AI,Steering Behaviors
 
 **What is AI?**
 
 **What is Steering Behaviors?**
+
+###### How-to
+
+###### Task
+
 
 #####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
 
