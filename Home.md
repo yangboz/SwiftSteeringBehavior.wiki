@@ -26,14 +26,27 @@ During those sections we can learn: How to create games in Swift using the new X
 
 ####1. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 1- Hello Swift
 
+#### iOS8,Swift,Sprite Kit
+
+**What is iOS8?** iOS 8 is the biggest release for developers since the introduction of the App Store. We’ve given them new tools to extend the reach of their apps and opened up new opportunities for them to take advantage of iCloud, Touch ID, and more. Which means you’re seeing exciting new apps with capabilities that were never possible before.
+
+**What is Swift?** Swift is an innovative new programming language for Cocoa and Cocoa Touch. Writing code is interactive and fun, the syntax is concise yet expressive, and apps run lightning-fast. Swift is ready for your next iOS and OS X project — or for addition into your current app — because Swift code works side-by-side with Objective-C.
 
 ####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
 
 ####3. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 3- Vector2D SpriteKit
 
+**What is Sprite Kit?** Sprite Kit provides a graphics rendering and animation infrastructure that you can use to animate arbitrary textured images, or sprites. Sprite Kit uses a traditional rendering loop where the contents of each frame are processed before the frame is rendered. Your game determines the contents of the scene and how those contents change in each frame. Sprite Kit does the work to render frames of animation efficiently using the graphics hardware. Sprite Kit is optimized so that the positions of sprites can be changed arbitrarily in each frame of animation.
+
 ####4. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 4- SpriteKit AI
 
 ####5. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 5- AI Steering Behaviors
+
+#### AI,Steering Behaviors
+
+**What is AI?** Artificial intelligence (AI) is the intelligence exhibited by machines or software. It is an academic field of study which studies the goal of creating intelligence, whether in emulating human-like intelligence or not. 
+
+**What is Steering Behaviors?** Steering behaviors aim to help autonomous characters move in a realistic manner, by using simple forces that are combined to produce life-like, improvisational navigation around the characters' environment. 
 
 ####6. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 6- Steering Behaviors SpriteKit
 
