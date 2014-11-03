@@ -26,6 +26,18 @@ During those sections we can learn: How to create games in Swift using the new X
 
 #####1. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 1- Hello Swift
 
+In this tutorial, we begin our study of iOS8 Swift programming with a general overview of Apple's new language. We go on to define the iOS8 applications that a programming language named Swift can expect to encounter every programming-day,the XCode-6 parts that you actually touch.
+
+In this lesson, we discuss the stages of Swift programming  and how it relate to the constituent parts that make up the modern iOS8 applications.
+
+After this lesson, you will be able to: Describe the three stages of computing.
+
+Estimated lesson time: 15 minutes
+
+####### iOS8,Swift,SpiritKit
+
+####### AI,SteeringBehaviors
+
 #####2. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 2- Swift Vector2D
 
 #####3. Developing AI(Steering Behaviors) Using iOS8+Swift+SpriteKit – Part 3- Vector2D SpriteKit
