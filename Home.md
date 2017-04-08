@@ -1,10 +1,10 @@
 Welcome to the SwiftSteeringBehavior wiki!
 
-My teaching philosophy is best described in the words of Benjamin Franklin:
+_My teaching philosophy is best described in the words of Benjamin Franklin:_
 
-"Tell me and I forget. Teach me and I remember. Involve me and I learn."
+_"Tell me and I forget. Teach me and I remember. Involve me and I learn."_
 
-I hope that we can create many beautiful things together and learn from each other.
+_I hope that we can create many beautiful things together and learn from each other._
 
 ## Description:
 
