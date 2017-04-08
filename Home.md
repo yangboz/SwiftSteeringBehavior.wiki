@@ -1,5 +1,11 @@
 Welcome to the SwiftSteeringBehavior wiki!
 
+My teaching philosophy is best described in the words of Benjamin Franklin:
+
+"Tell me and I forget. Teach me and I remember. Involve me and I learn."
+
+I hope that we can create many beautiful things together and learn from each other.
+
 ## Description:
 
 This workshop helps both beginner and professional to sharpen their programming skills through a step-by-step approach.
