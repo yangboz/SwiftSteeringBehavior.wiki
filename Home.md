@@ -18,7 +18,7 @@ Reader learn to develop the writing process from brainstorming to outlining, to 
 
 ### Draft:
 
-Title: How to use Swfit and SpriteKit for programming AI-Steering Behaviors!
+Title: How to use Swfit and SpriteKit for programming AI Steering Behaviors!
 
 Step1: How to use  Swift for programming a Vector2D class;(including new APIs on SpriteKit’s Vector2D)
 
@@ -27,6 +27,42 @@ Step2:How to use Vector2D and SpriteKit for programming AI-Steering Behaviors-Ar
 Step3:How to use Vector2D and SpriteKit for programming more AI-Steering Behaviors(Flee,Avoid,Wand…);(including Xcode6 Scene Editor, Playgrounds)
 
 During those sections we can learn: How to create games in Swift using the new Xcode6 Scene Editor, Playgrounds, and new APIs.
+
+#### Summary: Hello Swift+Vector2D+SpritKit+AI+SteeringBehaviors.
+
+
+Tutorial#1:
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 1 Hello Swift (Done.)
+
+
+Tutorial#2:
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 2 Swift Vector2D (Done.)
+
+
+Tutorial#3:
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 3 Vector2D+SpriteKit
+
+
+Tutorial#4:
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 4 SpriteKit+AI
+
+
+Tutorial#5: 
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 5 AI+Steering Behaviors
+
+Tutorial#6:
+
+Developing AI(Steering Behaviors) Using iOS8 Swift SpriteKit – Part 6 Steering Behaviors+SpriteKit
+
+
+Final: fully code base release: 
+
+Code documentation, unit test,integration test, finally library/framework release.
 
 ### Workshop:
 
